@@ -1,14 +1,14 @@
-KismetDebuggerMod : 1
-EventViewerMod : 1
+; Performance-tuned default for Far Far West.
+; Heavy debug mods (KismetDebugger, EventViewer, LineTrace, ...) are disabled or
+; not shipped in this player build to avoid in-game stutter. Use the zDEV build if you need them.
+
 CheatManagerEnablerMod : 1
-ActorDumperMod : 0
 ConsoleCommandsMod : 1
 ConsoleEnablerMod : 1
 SplitScreenMod : 0
-LineTraceMod : 1
+LineTraceMod : 0
 BPML_GenericFunctions : 1
 BPModLoaderMod : 1
-jsbLuaProfilerMod : 0
 
 
 
